@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FC Schalke 04 · Ticket</title>
+<style>html,body{margin:0;height:100%;background:#fff;overflow:hidden}iframe{border:0;width:100vw;height:100vh;display:block}</style>
+</head>
+<body>
+<iframe id="t" title="Ticket"></iframe>
+<script>
+var f = document.getElementById('t');
+function load(){ f.src = 'ticket.pdf?v=' + Date.now(); }
+load();
+setInterval(load, 300000);
+document.addEventListener('visibilitychange', function(){ if(!document.hidden) load(); });
+</script>
+</body>
+</html>
